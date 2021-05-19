@@ -1,7 +1,7 @@
 ## Для начала нужно установить библиотеку pyinstaller через терминал
 `pip install pyinstaller`
 ## Затем, в том же терминале надо прописать следующую команду
-`pyinstaller server.py --log-level WARN --clean --console --noconfirm --name ClinRec --distpath "C:\Users\danil\Desktop\ClinRecExe\ClinRecExe" --workpath "C:\Users\danil\Desktop\ClinRecExe\ClinRecExeTMP" --add-data "templates;templates" --add-data "static;static" --add-data "fonts;fonts" --add-data "wkhtmltopdf;wkhtmltopdf" --add-data "db_config.txt;.""`
+`pyinstaller server.py --log-level WARN --clean --console --noconfirm --name ClinRec --distpath "..\ClinRecExe" --workpath "..\ClinRecExeTMP" --add-data "templates;templates" --add-data "static;static" --add-data "fonts;fonts" --add-data "wkhtmltopdf;wkhtmltopdf" --add-data "db_config.txt;."`
 ## Теперь разберем ее
 * --clean — убирает лишние файлы при создании exe, чтобы "облегчить" готовую сборку
 * --console — делает приложение консольным, чтобы отслеживать состояние сервера
